@@ -1,0 +1,2 @@
+timestamp,user_id,ticker,amount,model,rmse,profit
+2026-01-14 19:02:36,614186526,TSLA,1000.0,Ridge Regression,13.0603,0.0
